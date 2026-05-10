@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Namma-Mela</string>
+    <string name="app_tagline">Drama Company Digital Box-Office</string>
+
+    <!-- Bottom nav titles -->
+    <string name="title_home">Home</string>
+    <string name="title_cast">Cast</string>
+    <string name="title_seats">Seats</string>
+    <string name="title_fan_wall">Fan Wall</string>
+
+    <!-- Home -->
+    <string name="home_empty_title">No Show Tonight</string>
+    <string name="home_empty_subtitle">The manager hasn\'t posted a show yet</string>
+
+    <!-- Cast -->
+    <string name="cast_empty">No cast members yet</string>
+
+    <!-- Seats -->
+    <string name="seats_empty">No seat map available</string>
+    <string name="seats_screen_label">SCREEN</string>
+    <string name="seats_legend_available">Available</string>
+    <string name="seats_legend_selected">Selected</string>
+    <string name="seats_legend_booked">Booked</string>
+    <string name="seats_book_selected">Book Selected Seats</string>
+    <string name="seats_nothing_selected">Select seats to continue</string>
+    <string name="seats_selected_count">%1$d seat(s) selected</string>
+    <string name="seats_already_reserved">Seat already booked</string>
+    <string name="seats_book_success">%1$d seat(s) booked successfully</string>
+
+    <!-- Fan Wall -->
+    <string name="fanwall_empty">No messages yet</string>
+    <string name="fanwall_hint">Leave your applause for tonight\'s cast</string>
+    <string name="fanwall_post">Post Applause</string>
+
+    <!-- PIN Dialog -->
+    <string name="pin_dialog_title">Manager Access</string>
+    <string name="pin_dialog_subtitle">Enter your 4-digit PIN</string>
+    <string name="hint_pin">PIN</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="error_wrong_pin">Incorrect PIN. Try again.</string>
+    <string name="error_empty_pin">Please enter a PIN</string>
+    <string name="error_invalid_pin_format">PIN must be exactly 4 digits</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_welcome">Welcome, Manager 🎭</string>
+    <string name="dashboard_subtitle">Quick controls for tonight\'s operations</string>
+    <string name="btn_post_show">Post Tonight\'s Show</string>
+    <string name="btn_manage_cast">Manage Cast</string>
+    <string name="btn_reset_seats">Reset Seats</string>
+    <string name="btn_fan_wall">Fan Wall</string>
+    <string name="add_show_title">Add New Show</string>
+    <string name="add_show_action">Add Show</string>
+    <string name="add_show_hint_title">Show title</string>
+    <string name="add_show_hint_genre">Genre</string>
+    <string name="add_show_hint_duration">Duration</string>
+    <string name="add_show_hint_start_time">Start time</string>
+    <string name="add_show_hint_description">Description</string>
+    <string name="add_show_title_required">Show title is required</string>
+    <string name="add_show_success">New show added and set as active</string>
+
+    <!-- Menus -->
+    <string name="menu_settings">Settings</string>
+    <string name="menu_logout">Logout</string>
+</resources>

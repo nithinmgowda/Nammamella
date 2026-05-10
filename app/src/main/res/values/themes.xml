@@ -1,0 +1,35 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Nammamela" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Primary brand color (Gold) -->
+        <item name="colorPrimary">@color/gold_primary</item>
+        <item name="colorOnPrimary">@color/text_on_gold</item>
+        <item name="colorPrimaryContainer">@color/gold_dark</item>
+        <item name="colorOnPrimaryContainer">@color/gold_primary_variant</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/gold_primary_variant</item>
+        <item name="colorOnSecondary">@color/text_on_gold</item>
+        <item name="colorSecondaryContainer">@color/dark_surface_variant</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary</item>
+
+        <!-- Background and Surface -->
+        <item name="android:colorBackground">@color/deep_dark_bg</item>
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/dark_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/error_red</item>
+        <item name="colorOnError">@color/deep_dark_bg</item>
+
+        <!-- System bars -->
+        <item name="android:statusBarColor">@color/deep_dark_bg</item>
+        <item name="android:navigationBarColor">@color/dark_surface</item>
+    </style>
+
+    <style name="Theme.Nammamela" parent="Base.Theme.Nammamela" />
+    <style name="Theme.Nammamela.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog" />
+
+</resources>
