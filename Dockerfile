@@ -1,4 +1,4 @@
-FROM eclipse-temurin:17-jdk-jammy
+FROM eclipse-temurin:17-jdk-jammy AS builder
 
 # Install required Linux tools
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -31,8 +31,28 @@ RUN yes | sdkmanager --licenses > /dev/null \
 WORKDIR /workspace
 COPY . .
 
-# Build release APK by default
+# Build release APK
 RUN chmod +x ./gradlew && ./gradlew clean assembleRelease --no-daemon
 
-# Artifact location:
-# /workspace/app/build/outputs/apk/release/app-release.apk
+FROM python:3.12-slim
+
+WORKDIR /srv
+
+# Copy built APK from builder stage
+COPY --from=builder /workspace/app/build/outputs/apk/release/app-release.apk /srv/app-release.apk
+
+# Optional index page for quick browser access
+RUN printf '%s\n' \
+  '<!doctype html>' \
+  '<html>' \
+  '<head><meta charset="utf-8"><title>Nammamela APK</title></head>' \
+  '<body>' \
+  '<h1>Nammamela APK</h1>' \
+  '<p><a href="/app-release.apk">Download app-release.apk</a></p>' \
+  '</body>' \
+  '</html>' > /srv/index.html
+
+EXPOSE 8080
+
+# Keep container running and serve files over TCP
+CMD ["python", "-m", "http.server", "8080", "--bind", "0.0.0.0"]
